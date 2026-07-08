@@ -1,0 +1,49 @@
+# macOS
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Secrets and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Dependencies
+node_modules/
+vendor/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Build outputs
+dist/
+build/
+out/
+target/
+.next/
+.nuxt/
+
+# Logs and caches
+*.log
+.cache/
+*.tmp
+.turbo/
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.user
